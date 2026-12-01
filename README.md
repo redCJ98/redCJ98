@@ -12,7 +12,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Carlos%20%7C%20algoxoan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Machine%20Learning%20%C2%B7%20Computer%20Vision&descAlignY=58&descSize=16" alt="header"/>
 
 <a href="https://github.com/redCJ98">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=2C9FD9&center=true&vCenter=true&width=640&lines=Data+Scientist+%7C+Cient%C3%ADfico+de+datos;Machine+Learning+%26+Computer+Vision;Modelos+predictivos+para+deportes+y+esports;Estudiante+en+42+M%C3%A1laga+%F0%9F%9A%80" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=2C9FD9&center=true&vCenter=true&width=640&lines=Data+Scientist+%7C+Cient%C3%ADfico+de+datos;Machine+Learning+%26+Computer+Vision;Modelos+predictivos+para+deportes+e+esports;Estudiante+en+42+M%C3%A1laga+%F0%9F%9A%80" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -38,7 +38,7 @@ Me muevo entre los **datos**, la **estadística** y el **deporte**: me encanta c
 
 ### 🔭 En qué ando
 - 🎓 Cursando el programa de **42 Málaga**.
-- 📊 Desarrollando modelos predictivos aplicados a deportes y esports.
+- 📊 Desarrollando modelos predictivos aplicados a deportes e esports.
 - 👁️ Profundizando en **Computer Vision** y en la aplicación de la IA a procesos de negocio.
 
 ### 🤝 Me encantaría colaborar en
@@ -146,12 +146,13 @@ Sports, video games and anything that can be turned into a dataset.
 <!-- ============ PIE [OPCIONAL] ============ -->
 <div align="center">
 
-<!-- 5) Contador de visitas -->
+<!--
+5) Contador de visitas
 ![Profile views](https://komarev.com/ghpvc/?username=redCJ98&label=Profile%20views&color=2c5364&style=flat-square)
+-->
 
 <!-- 6) Frase aleatoria -->
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random quote" />
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer"/>
 
 </div>
