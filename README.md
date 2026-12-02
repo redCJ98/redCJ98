@@ -138,9 +138,6 @@ Sports, video games and anything that can be turned into a dataset.
 | 🔴 **[Pokémon Wikidex: Scraping & Analysis](https://github.com/redCJ98/PokeScrapper)** | <img src="https://flagcdn.com/w20/es.png" height="12" alt="es" /> Extracción de datos de una fuente web no estructurada, EDA, pruebas estadísticas y modelos supervisados y no supervisados (clasificación y clustering).<br><img src="https://flagcdn.com/w20/gb.png" height="12" alt="gb" /> Data extraction from an unstructured web source, EDA, statistical tests and supervised/unsupervised models (classification and clustering). | `Python` `Selenium` `scikit-learn` |
 | ⚛️ **[Numerical integration of the Friedmann equations / TFG de Física](https://github.com/redCJ98/tfg-friedman)** | <img src="https://flagcdn.com/w20/es.png" height="12" alt="es" /> Resolución numérica de la primera ecuación de Friedmann tras adimensionalizarla con la constante de Hubble. Validación con los universos de solución analítica (materia, radiación y energía oscura) y resolución del modelo **ΛCDM** con parámetros de Planck 2018: transición a expansión acelerada hace ~7 Gyr y edad del universo de ~13,8 Gyr.<br><img src="https://flagcdn.com/w20/gb.png" height="12" alt="gb" /> Numerical solution of the first Friedmann equation after non-dimensionalising it with the Hubble constant. Validated against analytically solvable universes (matter, radiation, dark energy), then used to solve the **ΛCDM** model with Planck 2018 parameters: transition to accelerated expansion ~7 Gyr ago and a universe age of ~13.8 Gyr. | `Python` `SciPy` `odeint` |
 
-> 🔒 *Mi TFM del Máster en Data Science es confidencial y no puede compartirse públicamente.*
-> *My Data Science Master's thesis is confidential and can't be shared publicly.*
-
 ---
 
 <!-- ============ PIE [OPCIONAL] ============ -->
